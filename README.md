@@ -15,6 +15,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Prashant-Kumar-Codes/Learn-DSA/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Prashant-Kumar-Codes/Learn-DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Prashant-Kumar-Codes/DSA_Record_Python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [2706-buy-two-chocolates](https://github.com/Prashant-Kumar-Codes/Learn-DSA/tree/master/2706-buy-two-chocolates) |
 ## Greedy
 |  |
@@ -53,4 +54,8 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Prashant-Kumar-Codes/Learn-DSA/tree/master/0004-median-of-two-sorted-arrays) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Prashant-Kumar-Codes/DSA_Record_Python/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
